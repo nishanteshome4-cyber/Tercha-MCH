@@ -1,0 +1,26 @@
+{
+  "name": "ታርጫ የእናቶችና ህጻናት ጤና | Tercha Maternal & Child Health",
+  "short_name": "Tercha MCH",
+  "description": "የደቡብ ምዕራብ ኢትዮጵያ ህዝቦች ክልል የዳውሮ ዞን ታርጫ ከተማ አስተዳደር የእናቶችና ህጻናት ጤና መከታተያ",
+  "categories": ["medical", "health", "parenting"],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#14B8A6",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

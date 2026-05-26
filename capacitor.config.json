@@ -1,0 +1,6 @@
+{
+  "appId": "com.tercha.maternalapp",
+  "appName": "Tercha Maternal Care",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

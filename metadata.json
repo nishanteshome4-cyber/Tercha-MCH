@@ -1,0 +1,6 @@
+{
+  "name": "ታርጫ የእናቶችና ህጻናት ጤና | Tercha Maternal & Child Health",
+  "description": "የደቡብ ምዕራብ ኢትዮጵያ ህዝቦች ክልል የዳውሮ ዞን ታርጫ ከተማ አስተዳደር የእናቶችና ህጻናት ጤና መከታተያ፣ የቅድመ/ድህረ ወልድ (ANC/PNC) ግንዛቤ ትምህርቶች እና የክትባት አገልግሎት መከታተያ ፖርታል",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
